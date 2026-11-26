@@ -1,5 +1,8 @@
 # ISO/IEC 27001:2022 ISMS Audit & Risk Register Toolkit
 
+[![CI](https://github.com/ameemakhtr/ISO-27001-2022-ISMS-Audit-Toolkit/actions/workflows/ci.yml/badge.svg)](https://github.com/ameemakhtr/ISO-27001-2022-ISMS-Audit-Toolkit/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+
 A reusable, open-source **Governance, Risk, and Compliance (GRC)** toolkit implementing all **93 ISO/IEC 27001:2022 Annex A controls**, a **CIA Triad Asset Register**, a **Clause 6.1.2/6.1.3 Likelihood × Impact Risk Register**, a **Statement of Applicability (SoA)**, and an automated Python compliance validation & scoring CLI.
 
 > **Author:** Ameem Akhtar  

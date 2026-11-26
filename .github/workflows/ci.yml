@@ -1,0 +1,30 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Build workbook and score template
+        run: |
+          python scripts/build_isms_workbook.py
+          python scripts/score_audit.py templates/ISO_27001_2022_Audit_Toolkit_Template.xlsx
+
+      - name: Run unit tests
+        run: python -m unittest discover -s tests -v
