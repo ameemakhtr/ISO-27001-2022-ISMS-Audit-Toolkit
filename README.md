@@ -11,6 +11,12 @@ A reusable, open-source **Governance, Risk, and Compliance (GRC)** toolkit imple
 
 ---
 
+## Problem Statement & Purpose
+
+Ad-hoc security audit spreadsheets frequently break cross-sheet formulas, miss Annex A controls, and allow inconsistent likelihood/impact or residual risk calculations—while institutional audit workbooks cannot be shared publicly due to sensitive findings. This toolkit replaces manual spreadsheet setup with a **reproducible, sanitized ISO/IEC 27001:2022 audit template generator** and an automated compliance/invariant checker.
+
+---
+
 ## Key Features
 
 * **Complete 93-Control Annex A Catalog ([`data/annex_a_controls.json`](./data/annex_a_controls.json)):**
@@ -52,6 +58,13 @@ python scripts/score_audit.py templates/ISO_27001_2022_Audit_Toolkit_Template.xl
 ```bash
 python -m unittest discover -s tests -v
 ```
+
+---
+
+## Outcomes & Conclusion
+
+* **100% Standard Coverage:** Reproducibly generates an 8-sheet workbook covering all `93` Annex A controls (`A.5`–`A.8`), linked dynamically into `Statement_of_Applicability` and `Executive_Summary`.
+* **Built-In Integrity Guardrails:** `score_audit.py` enforces unique control IDs (`93/93`), valid dropdown statuses, `1–5` risk scoring bounds, and `Residual <= Inherent` invariants—verified by automated unit tests and GitHub Actions CI.
 
 ---
 
